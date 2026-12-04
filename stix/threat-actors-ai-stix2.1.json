@@ -12339,6 +12339,27 @@
   {
    "type": "intrusion-set",
    "spec_version": "2.1",
+   "id": "intrusion-set--f64d31ac-86b2-5188-83da-0c555f78a74d",
+   "created": "2026-11-01T00:00:00.000Z",
+   "modified": "2026-11-01T00:00:00.000Z",
+   "name": "UnSub (Chinese-nexus Cairn operator, East Asian universities) — Amazon",
+   "description": "Amazon Threat Intelligence investigated an unauthenticated, publicly reachable Cairn server (open-source autonomous AI penetration-testing framework that coordinates multiple AI agents from a plain-language goal) belonging to a threat actor it assesses \"with moderate confidence\" is Chinese-nexus (Simplified Chinese prompts, China Standard Time script timestamps, targeting of universities \"likely of strategic interest to China\"). Over \"an approximately 48-hour period beginning September 8, 2026\" the operator pointed Cairn agents at universities in East Asia outside mainland China with the goal \"obtain shell access\"; the agents planned and adjusted their own steps, reached a university Redis instance, a GPU server and a second university network via a tunnel, and discovered and exploited a path-traversal flaw in the upload endpoint of an open-source medical-imaging AI application (MONAI Label, GHSA-qc22-rmgc-vg94) that Amazon assesses \"with high confidence\" was a zero-day. *Analyst note: Amazon is not a config-trusted source; verified as original primary research via a syndicated copy of the post (the AWS page body was truncated on fetch). No underlying models named. Actor intervened in one session. Vendor source.* AWS Security Blog",
+   "aliases": [
+    "UnSub"
+   ],
+   "first_seen": "2026-09-01T00:00:00.000Z",
+   "last_seen": "2026-09-01T00:00:00.000Z",
+   "external_references": [
+    {
+     "source_name": "Amazon",
+     "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
+     "description": "AWS Security Blog"
+    }
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
    "id": "intrusion-set--f743042c-901d-5531-9aea-e91669c7f567",
    "created": "2026-09-01T00:00:00.000Z",
    "modified": "2026-09-01T00:00:00.000Z",
@@ -15097,6 +15118,16 @@
    "relationship_type": "uses",
    "source_ref": "intrusion-set--c0d771a6-5b8e-5056-b51b-026fbc2ece9b",
    "target_ref": "attack-pattern--514f83a2-c1de-5f2c-823b-f63408c046dc"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--309c4900-d491-5033-a0aa-5da94a1aae1f",
+   "created": "2024-01-01T00:00:00.000Z",
+   "modified": "2024-01-01T00:00:00.000Z",
+   "relationship_type": "uses",
+   "source_ref": "intrusion-set--f64d31ac-86b2-5188-83da-0c555f78a74d",
+   "target_ref": "attack-pattern--e593b544-e68f-5823-8dac-01fca2ecf7a3"
   },
   {
    "type": "relationship",
@@ -18611,6 +18642,16 @@
   {
    "type": "relationship",
    "spec_version": "2.1",
+   "id": "relationship--7f7af508-1c99-52bd-9d23-42be12831e46",
+   "created": "2024-01-01T00:00:00.000Z",
+   "modified": "2024-01-01T00:00:00.000Z",
+   "relationship_type": "uses",
+   "source_ref": "intrusion-set--f64d31ac-86b2-5188-83da-0c555f78a74d",
+   "target_ref": "attack-pattern--a7784b97-1ca9-5ad6-9c79-b33fe650cbbc"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
    "id": "relationship--7fddd77a-7e04-5c2c-9c8b-a60beceae96b",
    "created": "2024-01-01T00:00:00.000Z",
    "modified": "2024-01-01T00:00:00.000Z",
@@ -18787,6 +18828,16 @@
    "relationship_type": "indicates",
    "source_ref": "indicator--22dabbc3-390c-5391-81b8-c0a8524ca2fa",
    "target_ref": "intrusion-set--166ae14e-49aa-5972-bbcb-25b7ca464ad7"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--848cae3d-4f94-53ac-abe2-233aba5c2d18",
+   "created": "2024-01-01T00:00:00.000Z",
+   "modified": "2024-01-01T00:00:00.000Z",
+   "relationship_type": "uses",
+   "source_ref": "intrusion-set--f64d31ac-86b2-5188-83da-0c555f78a74d",
+   "target_ref": "attack-pattern--b0caf548-cb26-573e-97e7-5855a65e445b"
   },
   {
    "type": "relationship",
@@ -22061,6 +22112,16 @@
   {
    "type": "relationship",
    "spec_version": "2.1",
+   "id": "relationship--d127fe01-0784-55de-a03f-9b932aae9b80",
+   "created": "2024-01-01T00:00:00.000Z",
+   "modified": "2024-01-01T00:00:00.000Z",
+   "relationship_type": "uses",
+   "source_ref": "intrusion-set--f64d31ac-86b2-5188-83da-0c555f78a74d",
+   "target_ref": "attack-pattern--4902ab05-3a65-5a4c-b13c-b4dc7e68ae07"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
    "id": "relationship--d13109eb-76ee-5cb9-9102-d801596a7b11",
    "created": "2024-01-01T00:00:00.000Z",
    "modified": "2024-01-01T00:00:00.000Z",
@@ -22357,6 +22418,16 @@
    "relationship_type": "uses",
    "source_ref": "intrusion-set--1c4bc30b-87cd-5138-afde-25c2e64442a8",
    "target_ref": "attack-pattern--e593b544-e68f-5823-8dac-01fca2ecf7a3"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--d760fc77-a563-5b5d-a82b-a64af5e7fd0d",
+   "created": "2024-01-01T00:00:00.000Z",
+   "modified": "2024-01-01T00:00:00.000Z",
+   "relationship_type": "uses",
+   "source_ref": "intrusion-set--f64d31ac-86b2-5188-83da-0c555f78a74d",
+   "target_ref": "attack-pattern--390c55e0-084f-5cb6-be7b-e30539db73dd"
   },
   {
    "type": "relationship",
@@ -25133,6 +25204,30 @@
     {
      "source_name": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--71aefe28-a218-55d0-8123-97c6f59b5059",
+   "created": "2026-11-01T00:00:00.000Z",
+   "modified": "2026-11-01T00:00:00.000Z",
+   "name": "AWS Security Blog — Chinese-nexus actor's Cairn AI agents found a zero-day on their own",
+   "published": "2026-11-01T00:00:00.000Z",
+   "created_by_ref": "identity--9a5896b7-4e0a-5eac-a7bf-f965756fa2f8",
+   "object_refs": [
+    "attack-pattern--390c55e0-084f-5cb6-be7b-e30539db73dd",
+    "attack-pattern--4902ab05-3a65-5a4c-b13c-b4dc7e68ae07",
+    "attack-pattern--a7784b97-1ca9-5ad6-9c79-b33fe650cbbc",
+    "attack-pattern--b0caf548-cb26-573e-97e7-5855a65e445b",
+    "attack-pattern--e593b544-e68f-5823-8dac-01fca2ecf7a3",
+    "intrusion-set--f64d31ac-86b2-5188-83da-0c555f78a74d"
+   ],
+   "external_references": [
+    {
+     "source_name": "Amazon",
+     "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
     }
    ]
   },

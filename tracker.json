@@ -1,6 +1,6 @@
 {
  "generated_from": "README.MD",
- "count": 158,
+ "count": 159,
  "entries": [
   {
    "table": "main",
@@ -739,6 +739,15 @@
    "ttp_md": "**LLM-orchestrated operations (Agentic AI attack orchestration)** TA0008 - Lateral Movement (agent ran the intrusion autonomously)<br><br>T1595 - Active Scanning<br><br>T1210 - Exploitation of Remote Services (EternalBlue, SMBGhost, PrintNightmare, SMB relay)<br><br>T1003 - OS Credential Dumping (secretsdump, LaZagne, Impacket)<br><br>T1110.003 - Brute Force: Password Spraying",
    "reported": "Jul 2026",
    "activity": "Jan 2026 – Jun 2026"
+  },
+  {
+   "table": "main",
+   "name": "UnSub (Chinese-nexus Cairn operator, East Asian universities) — Amazon",
+   "akas": "UnSub",
+   "brief": "Amazon Threat Intelligence investigated an unauthenticated, publicly reachable Cairn server (open-source autonomous AI penetration-testing framework that coordinates multiple AI agents from a plain-language goal) belonging to a threat actor it assesses \"with moderate confidence\" is Chinese-nexus (Simplified Chinese prompts, China Standard Time script timestamps, targeting of universities \"likely of strategic interest to China\"). Over \"an approximately 48-hour period beginning September 8, 2026\" the operator pointed Cairn agents at universities in East Asia outside mainland China with the goal \"obtain shell access\"; the agents planned and adjusted their own steps, reached a university Redis instance, a GPU server and a second university network via a tunnel, and discovered and exploited a path-traversal flaw in the upload endpoint of an open-source medical-imaging AI application (MONAI Label, GHSA-qc22-rmgc-vg94) that Amazon assesses \"with high confidence\" was a zero-day. *Analyst note: Amazon is not a config-trusted source; verified as original primary research via a syndicated copy of the post (the AWS page body was truncated on fetch). No underlying models named. Actor intervened in one session. Vendor source.* AWS Security Blog",
+   "ttp_md": "**LLM-orchestrated operations (Agentic AI attack orchestration)** TA0002 - Execution (agentic harness across kill-chain)<br><br>**LLM-assisted vulnerability research** T1588.006 - Obtain Capabilities: Vulnerabilities<br><br>T1190 - Exploit Public-Facing Application",
+   "reported": "Nov 2026",
+   "activity": "Sep 2026 – Sep 2026"
   },
   {
    "table": "main",
