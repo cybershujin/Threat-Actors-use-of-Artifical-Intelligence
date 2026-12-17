@@ -81,6 +81,18 @@ This is *not* for:
 |October | Zscaler ThreatLabz | [Inside a Global AI-Assisted Hacking Campaign](https://www.zscaler.com/blogs/security-research/inside-global-ai-assisted-hacking-campaign) |
 |October | Unit 42 (Palo Alto Networks) | [Next Exploit Opportunities: How a Threat Actor Used AI to Help Plan and Execute Multiple Types of Cybercrime Activities](https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/) |
 |November | Amazon Threat Intelligence | [Chinese-nexus actor's Cairn AI agents found a zero-day on their own](https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/) |
+|November | Microsoft | [What defenders need to know about ARTEX, the agentic AI framework threat actors abuse](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) |
+|November | DOJ (SDNY) | [Three foreign nationals arrested and charged in scheme to use super intelligence to defraud](https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud) |
+|December | FBI / IC3 | [Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector (I-120526-PSA)](https://www.ic3.gov/PSA/2026/PSA261205) |
+|December | CrowdStrike | [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/) |
+|December | Proofpoint | [2026: The Year of AI Slop](https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop) |
+|December | Zscaler ThreatLabz | [China-nexus threat actor weaponizes Cairn in large-scale AI-assisted attack](https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack) |
+|December | Infrawatch | [ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) |
+|December | SOCRadar | [NemesIIS (CVE-2026-142748) exploitation of US government servers](https://socradar.io/blog/us-government-exploitation-nemesiis-cve-2026-142748/) |
+|December | NorForge | [Camouflaged ARTEX used against LLM gateways and gift card vendors](https://norforge.com/blog/camouflaged-artex) |
+|December | Have I Been Squatted | [Inside the ARTEX threat actor targeting Japan and China's public sector](https://haveibeensquatted.com/blog/inside-the-artex-threat-actor-targeting-japan-and-chinas-public-sector) |
+|December | Zscaler ThreatLabz | [ThreatLabz 2026 Mobile Report: How AI Is Reshaping Android Malware](https://www.zscaler.com/blogs/security-research/threatlabz-2026-mobile-report-how-ai-reshaping-android-malware) |
+|December | Group-IB | [Heist on Autopilot (press release: AI agent financial data breach)](https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/) |
 
 
 ## 2025 Reports
