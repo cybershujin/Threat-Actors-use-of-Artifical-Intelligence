@@ -79,6 +79,50 @@ This is *not* for:
 |October | CrowdStrike | [CrowdStrike Uncovers New Agentic AI Campaigns](https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/) |
 |October | Recorded Future (Insikt Group) | [TAG-217 Targets South Korean Financial Services with ARTEX](https://www.recordedfuture.com/blog/tag-217-artex-south-korean-banks) |
 |October | Zscaler ThreatLabz | [Inside a Global AI-Assisted Hacking Campaign](https://www.zscaler.com/blogs/security-research/inside-global-ai-assisted-hacking-campaign) |
+|August | Genians Security Center | [Kimsuky Integrates AI into Attack Operations, From AI-Generated Decoy Documents to a Local LLM](https://www.genians.co.kr/en/blog/threat_intelligence/kimsuky_ai_llm) |
+|November | Taiwan MJIB | [調查局破獲駭侵消防救護系統案](https://www.mjib.gov.tw/news/Details/1/1227) |
+|November | CloudSEK | [Caught in 4K: The Rhysida Files](https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks) |
+|November | Acronis TRU | [BOSSAI: Inside the AI attack mesh that targeted Taiwan's emergency services](https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/) |
+|November | FBI | [FLASH AC-111226-MS: North Korean Hackers Use Secretly Recorded Webcam Library in “FaceStealer” Crypto Theft Scheme](https://www.ic3.gov/CSA/2026/261112.pdf) |
+|December | Microsoft | [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) |
+|December | Microsoft | [Agentic offensive framework used in software supply chain attack affecting hundreds](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) |
+|December | Microsoft | [ClickFix campaign targets crypto users with AI coding agent](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/) |
+|December | Microsoft | [Behind the prompts: What agentic attackers' own conversations reveal](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/) |
+|December | Anthropic | [Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) |
+|December | Okta | [State-aligned ARTEX operator targets chipmakers and newsmakers](https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/) |
+|December | Group-IB | [CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours](https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/) |
+|December | Group-IB | [CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms](https://www.group-ib.com/blog/cybersuperman-ai-agent/) |
+|December | Ransom-ISAC | [Hyflock: Behind the Mask](https://ransom-isac.org/blog/hyflock-behind-the-mask/) |
+|December | Atos Threat Research Center | [Rhysida's Agentic Offensive Framework: From OpenCode to Ransomware Operations](https://www.atos.ai/sites/default/files/2026-12/atos-tirc-rhysidas-agentic-offensive-framework.pdf) |
+|December | CyberScoop | [Com-linked extortion group shows signs of using ARTEX](https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/) |
+|December | Acronis TRU | [Cinnabar Starling: An AI-augmented intrusion campaign targeting U.S. policy organizations](https://www.acronis.com/en/tru/posts/cinnabar-starling-an-ai-augmented-intrusion-campaign-targeting-us-policy-organizations/) |
+|December | Cisco Talos | [Countering AI with AI: Reconstructing UAT-10147's observed operational attack chain](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/) |
+|December | BI.ZONE | [Как злоумышленники используют ИИ в атаках на российские компании](https://bi.zone/expertise/blog/kak-zloumyshlenniki-ispolzuyut-ii-v-atakakh-na-rossiyskie-kompanii/) |
+|December | Hunt.io | [AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers](https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers) |
+|December | SOCRadar | [ARTEX Agents Against U.S. Government Networks](https://socradar.io/research/artex-agents-us-government-networks/) |
+|December | SOCRadar | [Oktos: An Agentic C2 Framework for Post-Exploitation](https://socradar.io/blog/oktos-agentic-c2-framework/) |
+|December | Sophos CTU | [Access granted: Backstage at an ARTEX financial campaign](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) |
+|December | Modat | [How an AI Agent Broke Into Portugal's Public Sector With Old Tricks](https://modat.io/blog/when-the-attacker-is-an-ai-agent/) |
+|December | Perplexity | [How Perplexity defended against an autonomous AI attacker](https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker) |
+|December | Lupovis | [How forty AI agents took a food multinational apart](https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown) |
+|December | Lupovis | [An AI agent broke into a crypto exchange, then went hunting for the wallets](https://www.lupovis.io/blog/ai-agent-crypto-exchange-wallet-hunt) |
+|December | Lupovis | [111 travellers about to fly: how an AI agent built a phone list from four Hong Kong travel systems](https://www.lupovis.io/blog/ai-agent-hong-kong-travellers-unflown-call-list) |
+|December | Etugen | [Inside an Exposed ARTEX Swarm: Six Days of Autonomous AI Attacks Across Finance and iGaming](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) |
+|December | Wiz | [NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent](https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation) |
+|December | JPCERT/CC | [Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)](https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html) |
+|December | Censys | [Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/) |
+|December | Atos Threat Research Center | [ARTEX operational exposure: A multi-target campaign across Latin America](https://www.atos.ai/en/news-insights/blog/TRC-artex-operational-exposure-multi-target-campaign-across-latin-america) |
+|December | Vision Security | [One Operator, Many Crimes, Zero OpSec: Inside an AI Offensive Framework Left Wide Open](https://www.vision.security/resources/one-operator-many-crimes-zero-opsec) |
+|December | Symantec | [Machine Speed: AI-Assisted Attacks in the Wild](https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed) |
+|December | Guardia Civil | [Detenido en Barcelona el presunto autor del ciberataque que ha afectado a los servicios de la DGT](https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT/) |
+|December | SPF / CSA Singapore | [Joint Advisory on Investigations Into the Cyberattacks in Singapore, Including the Use of Agentic Offensive Frameworks Such As ARTEX](https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex) |
+|December | Silent Push | [Cairn AI Agent Campaign Targets Cloud Credentials](https://www.silentpush.com/blog/cairn-ai-agent-campaign-cloud-credentials/) |
+|December | Symantec | [Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims](https://www.security.com/threat-intelligence/cloverworm-crypto-north-korea-ai) |
+|December | CrowdStrike | [New Details Emerge on VAPOR PANDA's Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/) |
+|December | Gambit Security | [Inside a New Era of Cyberattacks: What I Learned From Investigating Hundreds of AI Attacks](https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents) |
+|December | Focus Taiwan / CNA | [6 Taiwanese men arrested in Philippines over AI deepfake scam](https://focustaiwan.tw/society/202612290018) |
+|December | Interfax-Ukraine | [Police bust ring defrauding Poles with deepfakes – prosecutors](https://en.interfax.com.ua/news/general/1259353.html) |
+|December | The Record | [Ukraine busts call center networks that used deepfakes, dating scams to steal money](https://therecord.media/ukraine-sbu-operation-against-scam-centers) |
 |October | Unit 42 (Palo Alto Networks) | [Next Exploit Opportunities: How a Threat Actor Used AI to Help Plan and Execute Multiple Types of Cybercrime Activities](https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/) |
 |November | Amazon Threat Intelligence | [Chinese-nexus actor's Cairn AI agents found a zero-day on their own](https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/) |
 
